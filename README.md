@@ -112,7 +112,7 @@ cargo run --release --bin header  # the whole header
 - **`ed25519-dalek`** (dalek-cryptography).
 - **Muhammed F. Esgin, Oguzhan Ersoy, Veronika Kuchta, Julian Loss, Amin Sakzad, Ron Steinfeld, Wayne Yang, Raymond K. Zhao:** iVRF, "A New Look at Blockchain Leader Election: Simple, Efficient, Sustainable and Post-Quantum" (ASIA CCS 2023), https://eprint.iacr.org/2022/993. The 608-byte figure is from Esgin's comparison of post-quantum VRFs (LB-VRF, X-VRF, SL-VRF, LaV, iVRF) in "A Tale of Practical Verifiable Random Functions based on Post-Quantum Assumptions" (Lattices meet Hashes workshop, EPFL, May 2023).
 - **BIKES preprod node:** the real header sizes.
-- **This repository:** cardanochest (BIKES stake pool), author. Research, code and measurements were done with Claude (Anthropic) as an AI assistant.
+- **This repository:** cardanobikes (BIKES stake pool), author. Research, code and measurements were done with Claude (Anthropic) as an AI assistant.
 
 ## License
 
